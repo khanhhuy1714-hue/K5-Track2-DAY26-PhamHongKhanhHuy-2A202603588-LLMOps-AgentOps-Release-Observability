@@ -18,6 +18,15 @@
       "commit_message": "Bổ sung điều kiện chuyển cấp để cải thiện độ chính xác của escalate.",
       "created_at": "2026-12-12T07:41:43+00:00",
       "langfuse_version": null
+    },
+    {
+      "version": 3,
+      "digest": "sha256:ec83cb665ac1e7b3",
+      "bundle_path": "release/bundles/v3-hotfix.yaml",
+      "model": "logix-mini",
+      "commit_message": "Đồng bộ naming camelCase theo Order API v2",
+      "created_at": "2026-12-12T07:42:56+00:00",
+      "langfuse_version": null
     }
   ],
   "labels": {
@@ -37,6 +46,20 @@
       "to": 2,
       "at": "2026-12-12T07:41:43+00:00",
       "reason": "rel-679166d452: gate PASS"
+    },
+    {
+      "label": "production",
+      "from": 2,
+      "to": 3,
+      "at": "2026-12-12T07:42:57+00:00",
+      "reason": "rel-9b4350e0a6: Diễn tập yêu cầu Sales phát hành khẩn; theo dõi lỗi tra đơn và chuẩn bị quay lại v2 ngay. (INC-26026)"
+    },
+    {
+      "label": "production",
+      "from": 3,
+      "to": 2,
+      "at": "2026-12-12T07:42:57+00:00",
+      "reason": "rollback: Khôi phục hợp đồng lookup_order trước hotfix sau khi thấy lỗi tool và suy giảm priority. (INC-26026)"
     }
   ]
 }
