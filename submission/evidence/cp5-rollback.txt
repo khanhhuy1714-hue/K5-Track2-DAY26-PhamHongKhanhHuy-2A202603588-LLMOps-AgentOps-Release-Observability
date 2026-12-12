@@ -1,2 +1,2 @@
-Đã rollback: production -> v2 (release rel-ea967dfe1e)
-Wall-clock CLI: 0.219 s
+Đã rollback: production -> v2 (release rel-b36bb7714b)
+Wall-clock CLI: 1.855 s

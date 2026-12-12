@@ -7,8 +7,8 @@
       "bundle_path": "release/bundles/v1.yaml",
       "model": "logix-mini",
       "commit_message": "v1 baseline production",
-      "created_at": "2026-12-12T07:34:23+00:00",
-      "langfuse_version": null
+      "created_at": "2026-12-12T07:59:01+00:00",
+      "langfuse_version": 1
     },
     {
       "version": 2,
@@ -16,8 +16,8 @@
       "bundle_path": "release/bundles/v2.yaml",
       "model": "logix-mini",
       "commit_message": "Bổ sung điều kiện chuyển cấp để cải thiện độ chính xác của escalate.",
-      "created_at": "2026-12-12T07:41:43+00:00",
-      "langfuse_version": null
+      "created_at": "2026-12-12T07:59:47+00:00",
+      "langfuse_version": 2
     },
     {
       "version": 3,
@@ -25,8 +25,8 @@
       "bundle_path": "release/bundles/v3-hotfix.yaml",
       "model": "logix-mini",
       "commit_message": "Đồng bộ naming camelCase theo Order API v2",
-      "created_at": "2026-12-12T07:42:56+00:00",
-      "langfuse_version": null
+      "created_at": "2026-12-12T07:59:58+00:00",
+      "langfuse_version": 3
     }
   ],
   "labels": {
@@ -37,28 +37,28 @@
       "label": "production",
       "from": null,
       "to": 1,
-      "at": "2026-12-12T07:34:23+00:00",
+      "at": "2026-12-12T07:59:02+00:00",
       "reason": "bootstrap"
     },
     {
       "label": "production",
       "from": 1,
       "to": 2,
-      "at": "2026-12-12T07:41:43+00:00",
-      "reason": "rel-679166d452: gate PASS"
+      "at": "2026-12-12T07:59:52+00:00",
+      "reason": "rel-1420c8b75f: gate PASS"
     },
     {
       "label": "production",
       "from": 2,
       "to": 3,
-      "at": "2026-12-12T07:42:57+00:00",
-      "reason": "rel-9b4350e0a6: Diễn tập yêu cầu Sales phát hành khẩn; theo dõi lỗi tra đơn và chuẩn bị quay lại v2 ngay. (INC-26026)"
+      "at": "2026-12-12T08:00:03+00:00",
+      "reason": "rel-6d4c5c3114: Diễn tập yêu cầu Sales phát hành khẩn; theo dõi lỗi tra đơn và chuẩn bị quay lại v2 ngay. (INC-26026)"
     },
     {
       "label": "production",
       "from": 3,
       "to": 2,
-      "at": "2026-12-12T07:42:57+00:00",
+      "at": "2026-12-12T08:00:08+00:00",
       "reason": "rollback: Khôi phục hợp đồng lookup_order trước hotfix sau khi thấy lỗi tool và suy giảm priority. (INC-26026)"
     }
   ]

@@ -1,7 +1,7 @@
 {
-  "release_id": "rel-462559b6e3",
-  "baseline_run": "baseline-312e01e4",
-  "candidate_run": "candidate-3c7d5f07",
+  "release_id": "rel-6d4c5c3114",
+  "baseline_run": "baseline-6afba299",
+  "candidate_run": "candidate-0666b57e",
   "decision": "FAIL",
   "policy_version": "gate-v1",
   "checks": [
