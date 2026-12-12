@@ -9,10 +9,19 @@
       "commit_message": "v1 baseline production",
       "created_at": "2026-12-12T07:34:23+00:00",
       "langfuse_version": null
+    },
+    {
+      "version": 2,
+      "digest": "sha256:c62862311111fbf6",
+      "bundle_path": "release/bundles/v2.yaml",
+      "model": "logix-mini",
+      "commit_message": "Bổ sung điều kiện chuyển cấp để cải thiện độ chính xác của escalate.",
+      "created_at": "2026-12-12T07:41:43+00:00",
+      "langfuse_version": null
     }
   ],
   "labels": {
-    "production": 1
+    "production": 2
   },
   "label_history": [
     {
@@ -21,6 +30,13 @@
       "to": 1,
       "at": "2026-12-12T07:34:23+00:00",
       "reason": "bootstrap"
+    },
+    {
+      "label": "production",
+      "from": 1,
+      "to": 2,
+      "at": "2026-12-12T07:41:43+00:00",
+      "reason": "rel-679166d452: gate PASS"
     }
   ]
 }
